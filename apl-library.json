@@ -3,7 +3,7 @@
  "package": "plivo",
  "version": "1.0.0",
  "title": "مكتبة plivo للغة APL",
- "description": "مكتبة plivo للغة APL. كلمات عربية للغة APL تلف حزمة plivo.",
+ "description": "إجراء المكالمات وإرسال الرسائل بأسماء عربية: الموارد والحسابات والأخطاء.",
  "entry": "plivo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
